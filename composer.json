@@ -2,7 +2,7 @@
     "name": "simple-as-fuck/php-package-template",
     "license": "Unlicense",
     "require": {
-        "php": "^8.2"
+        "php": "^8.3"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.0",
